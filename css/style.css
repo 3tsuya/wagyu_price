@@ -48,7 +48,6 @@ p {
   }
 }
 
-
 .submit-color {
   background-color: #DE660D;
   color: white;
@@ -69,4 +68,11 @@ p {
 footer {
   background-color: #343a40;
   text-align: center;
+}
+
+/*=======================
+虫眼鏡の色
+=========================*/
+.fa-search {
+  color: #17a2b8;
 }
